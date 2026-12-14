@@ -1,0 +1,28 @@
+# Environment files (keep the example)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# Data files and extracts. This repo is public, so no client data.
+*.csv
+*.xlsx
+*.hyper
+*.tdsx
+
+# Other Tableau files the script reads or writes. A .tds holds
+# connection details such as the BigQuery project.
+*.tds
+*.twbx
+*.partial
+*.zip
+
+# Claude Code local settings
+.claude/settings.local.json
